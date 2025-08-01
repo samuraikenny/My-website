@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message </title>
+    <link rel="stylesheet" href="cute-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .message-container {
+            padding: 4rem 0;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .message-card {
+            background: linear-gradient(135deg, #fff9c4 0%, #fff59d 100%);
+            border-radius: 25px;
+            padding: 3rem;
+            box-shadow: 0 15px 35px rgba(255, 193, 7, 0.3);
+            border: 3px solid #ffd54f;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .message-card::before {
+            content: '';
+            font-size: 3rem;
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0.8;
+        }
+        
+        .message-title {
+            font-size: 2.5rem;
+            color: #f57f17;
+            margin-bottom: 2rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .message-content {
+            font-size: 1.3rem;
+            color: #6d4c41;
+            line-height: 1.8;
+            text-align: left;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid #ff8f00;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .message-signature {
+            margin-top: 2rem;
+            font-size: 1.1rem;
+            color: #e65100;
+            font-weight: 600;
+            font-style: italic;
+        }
+        
+        @media (max-width: 768px) {
+            .message-card {
+                padding: 2rem;
+                margin: 1rem;
+            }
+            
+            .message-title {
+                font-size: 2rem;
+            }
+            
+            .message-content {
+                font-size: 1.1rem;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="cute-navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2> Apologies</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="cute-apology.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="video-apology.html" class="nav-link">Video Apology</a>
+                </li>
+                <li class="nav-item">
+                    <a href="photo-gallery.html" class="nav-link">Photo Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="final-message.html" class="nav-link active">Final Message</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-hero-cute">
+            <div class="container">
+                <h1 class="page-title"> A Short Message</h1>
+                <p class="page-subtitle">Just a few lines i wanted to say</p>
+            </div>
+        </section>
+
+        <section class="message-container">
+            <div class="container">
+                <div class="message-card">
+                    <h2 class="message-title">My Heartfelt Words</h2>
+                    <div class="message-content">
+                        I remember all the things but sometimes its just that i get overwhelmed and i end up blank in my mind and in that time if someone contacts me from their side then only i can talk and can tell them what actually happened. I am not a perfect person but i am trying my best in every single way and i know how much the word friend means so i wouldnt do anything which will hurt my friend and i will always try to and sorry once again about what happened.
+                    </div>
+                    <div class="message-signature">
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="cute-script.js"></script>
+</body>
+</html> 
